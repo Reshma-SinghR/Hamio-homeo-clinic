@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      HAMI HOMOEO CLINIC | Holistic Health & Natural Healing | Dr. Nila K J
+      BHMS
+    </title>
+    <meta
+      name="description"
+      content="Award-winning modern homeopathy clinic led by Dr. Nila K J BHMS in Puthenchira & Azhikode, Kerala. Specialized natural care for Psoriasis, PCOS, Asthma, Chronic Diseases & Pediatric Immunity."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 10 C30 35 15 50 15 70 A35 35 0 0 0 85 70 C85 50 70 35 50 10 Z' fill='%236C8E74'/></svg>"
+    />
+  </head>
+  <body>
+    <!-- Three.js 3D WebGL Background Canvas -->
+    <div id="bg-3d-canvas"></div>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <div class="nav-logo-icon">
+            <i data-lucide="leaf"></i>
+          </div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-title">HAMI</span>
+            <span class="nav-logo-subtitle">HOMOEO CLINIC</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Clinic</a></li>
+          <li><a href="#doctor" class="nav-link">Doctor</a></li>
+          <li><a href="#treatments" class="nav-link">Treatments</a></li>
+          <!-- <li><a href="#why-us" class="nav-link">Why Choose Us</a></li> -->
+          <li><a href="#blogs" class="nav-link">Blogs</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div style="display: flex; align-items: center; gap: 1rem">
+          <a
+            href="#appointment"
+            class="btn-primary"
+            style="padding: 0.75rem 1.6rem; font-size: 0.9rem"
+          >
+            <i data-lucide="calendar"></i> Book Appointment
+          </a>
+          <span class="hero-badge-pulse"></span>
+          <a href="tel:+919605008707" class="btn-primary" class="phone-link" style="padding: 0.75rem 1.6rem; font-size: 0.9rem">
+  <i data-lucide="phone"></i>
+  <span>9605008707</span>
+</a>
+
+
+          <!-- <i data-lucide="phone"></i> <span>9605008707</span> -->
+          <button
+            class="nav-mobile-btn"
+            id="mobile-toggle-btn"
+            aria-label="Toggle Menu"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-wrapper">
+          <!-- Hero Left Column: Headline & Floating Cards -->
+          <div class="hero-content">
+            <div class="hero-badge">
+              <!-- <span class="hero-badge-pulse"></span> -->
+              <!-- <i data-lucide="phone"></i> <span>9605008707</span> -->
+            </div>
+
+            <h1 class="hero-title">
+              Healing Begins <br />
+              <span class="text-gradient">With Nature</span>
+            </h1>
+
+            <!-- <p class="hero-subtitle">
+            Personalized homeopathic care for chronic conditions, preventive wellness, and healthier living led by <strong>Dr. Nila K J BHMS</strong>.
+          </p> -->
+
+            <div class="hero-actions">
+              <a href="#appointment" class="btn-primary">
+                <i data-lucide="sparkles"></i> Book Appointment
+              </a>
+              <a href="#treatments" class="btn-glass">
+                <i data-lucide="compass"></i> Explore Treatments
+              </a>
+            </div>
+
+            <!-- Floating UI Specialty Cards -->
+            <div class="hero-floating-grid" id="hero-specialties-grid">
+              <!-- Dynamic floating cards populated by JS -->
+            </div>
+          </div>
+
+          <!-- Hero Right Column: 3D Visual & Reception Overlay -->
+          <!-- <div class="hero-visual-container">
+            <div class="hero-main-card">
+              <img
+                src="/assets/hero_clinic_reception.jpg"
+                alt="Hami Homoeo Clinic Sunlit Reception"
+                class="hero-main-img"
+              /> -->
+
+              <!-- Illuminated Engraved Wall Logo Overlay -->
+              <!-- <div class="hero-reception-logo-overlay">
+                <div>
+                  <div class="reception-logo-title">HAMI HOMOEO CLINIC</div>
+                  <div class="reception-logo-sub">
+                    Holistic Health & Natural Healing
+                  </div>
+                </div>
+                <div
+                  style="
+                    width: 12px;
+                    height: 12px;
+                    border-radius: 50%;
+                    background: #2dd4bf;
+                    box-shadow: 0 0 12px #2dd4bf;
+                  "
+                ></div>
+              </div> -->
+            </div>
+
+            <!-- Floating Doctor Profile Badge -->
+            <!-- <div class="hero-doctor-badge">
+              <img
+                src="/assets/dr_midhun_mohan.jpg"
+                alt="Dr. Nila K J BHMS"
+                class="hero-doctor-avatar"
+              />
+              <div>
+                <div class="hero-doctor-name">Dr. Nila K J, BHMS</div>
+                <div class="hero-doctor-meta">Senior Homeopathy Specialist</div>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTOR HIGHLIGHT SECTION -->
+    <section class="section-padding doctor-section" id="doctor">
+      <div class="container">
+        <div class="doctor-grid">
+          <!-- Doctor Image Column -->
+          <div class="doctor-image-wrapper">
+            <div class="doctor-frame">
+              <img
+                src="/assets/dr.Nila_K J.png"
+                alt="Dr. Nila K J BHMS Consultation Room"
+                class="doctor-img"
+              />
+              <div class="doctor-experience-tag">12+ Years Excellence</div>
+            </div>
+          </div>
+
+          <!-- Doctor Details Column -->
+          <div>
+            <div class="section-tag">
+              <i data-lucide="award"></i> Compassionate Expert Care
+            </div>
+            <h2 style="margin-bottom: 1rem">Meet Dr. Nila K J</h2>
+            <p
+              style="
+                font-size: 1.1rem;
+                color: var(--sage-dark);
+                font-weight: 600;
+                margin-bottom: 1.25rem;
+              "
+            >
+              BHMS • Senior Homeopathic Physician & Holistic Wellness Specialist
+            </p>
+            <p style="margin-bottom: 1.5rem; line-height: 1.7">
+              Dr. Nila K J believes that true healthcare goes beyond
+              treating temporary symptoms—it restores systemic harmony to the
+              mind, body, and vital force. With over a decade of clinical
+              mastery in treating severe psoriasis, chronic sinus allergies,
+              pediatric immune deficiencies, and PCOS, Dr. Nila delivers
+              gentle, highly personalized constitutional remedies.
+            </p>
+
+            <!-- Floating Credentials Grid -->
+            <div class="doctor-specs-list">
+              <div class="doctor-spec-item">
+                <i
+                  data-lucide="check-circle-2"
+                  style="color: var(--teal-accent)"
+                ></i>
+                <span>BHMS Registered Specialist</span>
+              </div>
+              <div class="doctor-spec-item">
+                <i
+                  data-lucide="shield-check"
+                  style="color: var(--teal-accent)"
+                ></i>
+                <span>100% Steroid-Free Remedies</span>
+              </div>
+              <div class="doctor-spec-item">
+                <i
+                  data-lucide="heart-pulse"
+                  style="color: var(--teal-accent)"
+                ></i>
+                <span>Constitutional Mind-Body Care</span>
+              </div>
+              <div class="doctor-spec-item">
+                <i data-lucide="users" style="color: var(--teal-accent)"></i>
+                <span>Patient-Centered Compassion</span>
+              </div>
+            </div>
+
+            <div class="doctor-quote-box">
+              "Every patient carries their own natural healing ability.
+              Homeopathy is simply the key that unlocks it."
+            </div>
+
+            <div style="margin-top: 2rem">
+              <button class="btn-glass" id="open-doctor-modal-btn">
+                <i data-lucide="file-text"></i> View Detailed Biography &
+                Credentials
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT CLINIC SECTION -->
+    <section class="section-padding" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="building"></i> Modern Natural Healthcare
+          </div>
+          <h2>A Sanctuary of Calm & Scientific Healing</h2>
+          <p>
+            Hami Homoeo Clinic combines high-end luxury clinic architecture with
+            classical homeopathic principles to provide a soothing, sunlit
+            healthcare environment.
+          </p>
+        </div>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+          "
+        >
+          <div class="glass-card" style="padding: 2.5rem">
+            <h3 style="margin-bottom: 1.25rem" class="text-gradient">
+              Our Core Mission & Vision
+            </h3>
+            <p style="margin-bottom: 1.5rem">
+              Our mission is to empower families with safe, non-toxic, and
+              permanent natural healing. We maintain the highest standards of
+              clinical hygiene, organized glass bottle dispensaries, and warm
+              hospitality.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+              "
+            >
+              <li
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.8rem;
+                  font-weight: 600;
+                "
+              >
+                <div
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: rgba(16, 185, 129, 0.15);
+                    color: var(--emerald-accent);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                >
+                  <i data-lucide="check" style="width: 16px"></i>
+                </div>
+                Individualized Constitutional Case Taking
+              </li>
+              <li
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.8rem;
+                  font-weight: 600;
+                "
+              >
+                <div
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: rgba(16, 185, 129, 0.15);
+                    color: var(--emerald-accent);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                >
+                  <i data-lucide="check" style="width: 16px"></i>
+                </div>
+                Imported Ultra-Pure Homoeopathic Globules
+              </li>
+              <li
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 0.8rem;
+                  font-weight: 600;
+                "
+              >
+                <div
+                  style="
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    background: rgba(16, 185, 129, 0.15);
+                    color: var(--emerald-accent);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                >
+                  <i data-lucide="check" style="width: 16px"></i>
+                </div>
+                Zero Chemicals or Steroid Suppressants
+              </li>
+            </ul>
+          </div>
+
+          <div
+            style="
+              border-radius: var(--radius-lg);
+              overflow: hidden;
+              box-shadow: 0 20px 45px rgba(15, 38, 27, 0.1);
+            "
+          >
+            <img
+              src="/assets/clinic_consultation_room.jpg"
+              alt="Hami Homoeo Clinic Consultation Room"
+              style="
+                width: 100%;
+                height: 380px;
+                object-fit: cover;
+                display: block;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TREATMENTS & SERVICES SECTION -->
+    <section
+      class="section-padding"
+      id="treatments"
+      style="background: rgba(244, 247, 243, 0.5)"
+    >
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="activity"></i> Specialized Clinical Care
+          </div>
+          <h2>Homeopathic Treatments</h2>
+          <p>
+            Gentle, permanent, and individualized remedies for acute and chronic
+            conditions.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="treatments-filter" id="treatments-filter-container">
+          <!-- Populated via JS -->
+        </div>
+
+        <!-- Treatments Grid -->
+        <div class="treatments-grid" id="treatments-grid">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION
+    <!-- <section class="section-padding" id="why-us">
+      <div class="container">
+        <div class="why-section">
+          <div class="section-header why-header">
+            <div
+              class="section-tag"
+              style="
+                background: rgba(45, 212, 191, 0.15);
+                color: var(--teal-accent);
+                border-color: rgba(45, 212, 191, 0.3);
+              "
+            >
+              <i data-lucide="shield-check"></i> Uncompromised Standards
+            </div>
+            <h2>Why Choose Hami Homoeo Clinic?</h2>
+            <p>
+              We are dedicated to providing compassionate, evidence-aligned
+              natural care tailored to your family's needs.
+            </p>
+          </div>
+
+          <div class="why-grid" id="why-grid-container">
+            <!-- Dynamic feature cards -->
+          </div>
+        </div>
+      </div>
+    </section> 
+
+    <!-- APPOINTMENT BOOKING WIDGET -->
+    <section class="section-padding" id="appointment">
+      <div class="container">
+        <div class="booking-container">
+          <!-- Info Column -->
+          <div class="booking-info-card">
+            <div
+              class="section-tag"
+              style="
+                background: rgba(255, 255, 255, 0.15);
+                color: var(--oak-wood);
+                border-color: rgba(255, 255, 255, 0.2);
+              "
+            >
+              <i data-lucide="clock"></i> Easy Online Booking
+            </div>
+            <h2 class="booking-info-title">Schedule Your Consultation</h2>
+            <p class="booking-info-desc">
+              Choose your preferred clinic location, date, and convenient time
+              slot. Our team will verify your appointment instantly.
+            </p>
+
+            <ul class="booking-feature-list">
+              <li class="booking-feature-item">
+                <div class="booking-feature-icon">
+                  <i data-lucide="map-pin" style="width: 18px"></i>
+                </div>
+                <span>Two Convenient Clinics: Puthenchira & Azhikode</span>
+              </li>
+              <li class="booking-feature-item">
+                <div class="booking-feature-icon">
+                  <i data-lucide="user-check" style="width: 18px"></i>
+                </div>
+                <span>Direct Consultation with Dr. Nila K J</span>
+              </li>
+              <li class="booking-feature-item">
+                <div class="booking-feature-icon">
+                  <i data-lucide="phone-call" style="width: 18px"></i>
+                </div>
+                <span>Instant Call / WhatsApp Confirmation</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Form Column -->
+          
+<!-- Form Column -->
+<div class="glass-panel booking-form-card">
+  <form
+    id="appointment-form"
+    action="https://api.web3forms.com/submit"
+    method="POST"
+  >
+    <!-- W3Forms Configuration -->
+    <input type="hidden" name="access_key" value="5d37091f-26b5-4708-b26b-e96ca4715a83">
+    <input type="hidden" name="subject" value="New Homeopathy Clinic Appointment">
+    <input type="hidden" name="from_name" value="Homeopathy Clinic Website">
+    <input type="hidden" name="preferred_time" id="preferred-time" value="09:30 AM">
+
+    <div class="form-group">
+      <label class="form-label">Select Clinic Location</label>
+      <select
+        class="form-select"
+        id="book-location"
+        name="clinic_location"
+        required
+      >
+        <option value="Puthenchira Main Clinic (MI Piazza, Maniyankavu)">
+          Puthenchira Main Clinic (MI Piazza, Maniyankavu)
+        </option>
+        <option value="Azhikode Branch Clinic (Kodungallur)">
+          Azhikode Branch Clinic (Kodungallur)
+        </option>
+      </select>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem">
+      <div class="form-group">
+        <label class="form-label">Full Name</label>
+        <input
+          type="text"
+          class="form-control"
+          id="book-name"
+          name="name"
+          placeholder="e.g. Anish Kumar"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Phone Number</label>
+        <input
+          type="tel"
+          class="form-control"
+          id="book-phone"
+          name="phone"
+          placeholder="e.g. 9605008707"
+          required
+        />
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">
+        Treatment Interest / Health Concern
+      </label>
+      <select
+        class="form-select"
+        id="book-treatment"
+        name="treatment"
+      >
+        <option value="General Health">General Consultation</option>
+        <option value="Skin & Psoriasis">
+          Skin & Hair Disorders (Psoriasis / Eczema)
+        </option>
+        <option value="PCOS & Women Health">
+          Women's Health / PCOS
+        </option>
+        <option value="Child Immunity">
+          Pediatric / Child Immunity
+        </option>
+        <option value="Allergies & Asthma">
+          Sinusitis / Allergic Asthma
+        </option>
+        <option value="Migraine">Migraine & Neuralgia</option>
+        <option value="Arthritis">Arthritis & Joint Pain</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Preferred Date</label>
+      <input
+        type="date"
+        class="form-control"
+        id="book-date"
+        name="preferred_date"
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Select Available Time Slot</label>
+
+      <div class="time-slots-grid" id="time-slots-container">
+        <button
+          type="button"
+          class="time-slot-btn selected"
+          data-slot="09:30 AM"
+        >
+          09:30 AM
+        </button>
+
+        <button
+          type="button"
+          class="time-slot-btn"
+          data-slot="11:00 AM"
+        >
+          11:00 AM
+        </button>
+
+        <button
+          type="button"
+          class="time-slot-btn"
+          data-slot="12:15 PM"
+        >
+          12:15 PM
+        </button>
+
+        <button
+          type="button"
+          class="time-slot-btn"
+          data-slot="04:30 PM"
+        >
+          04:30 PM
+        </button>
+
+        <button
+          type="button"
+          class="time-slot-btn"
+          data-slot="06:00 PM"
+        >
+          06:00 PM
+        </button>
+
+        <button
+          type="button"
+          class="time-slot-btn"
+          data-slot="07:15 PM"
+        >
+          07:15 PM
+        </button>
+      </div>
+    </div>
+
+    <button
+      type="submit"
+      class="btn-primary"
+      style="width: 100%; margin-top: 1rem"
+    >
+      <i data-lucide="check-circle"></i>
+      Confirm Appointment Booking
+    </button>
+  </form>
+</div>
+
+<!-- Time Slot Selection Script -->
+<script>
+  document.querySelectorAll(".time-slot-btn").forEach((button) => {
+    button.addEventListener("click", function () {
+      document.querySelectorAll(".time-slot-btn").forEach((btn) => {
+        btn.classList.remove("selected");
+      });
+
+      this.classList.add("selected");
+
+      document.getElementById("preferred-time").value =
+        this.dataset.slot;
+    });
+  });
+</script>
+
+          <!-- <div class="glass-panel booking-form-card">
+            <form id="appointment-form">
+              <div class="form-group">
+                <label class="form-label">Select Clinic Location</label>
+                <select class="form-select" id="book-location" required>
+                  <option value="puthenchira">
+                    Puthenchira Main Clinic (MI Piazza, Maniyankavu)
+                  </option>
+                  <option value="azhikode">
+                    Azhikode Branch Clinic (Kodungallur)
+                  </option>
+                </select>
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"
+              >
+                <div class="form-group">
+                  <label class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="book-name"
+                    placeholder="e.g. Anish Kumar"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="book-phone"
+                    placeholder="e.g. 9605008707"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label"
+                  >Treatment Interest / Health Concern</label
+                >
+                <select class="form-select" id="book-treatment">
+                  <option value="General Health">General Consultation</option>
+                  <option value="Skin & Psoriasis">
+                    Skin & Hair Disorders (Psoriasis / Eczema)
+                  </option>
+                  <option value="PCOS & Women Health">
+                    Women's Health / PCOS
+                  </option>
+                  <option value="Child Immunity">
+                    Pediatric / Child Immunity
+                  </option>
+                  <option value="Allergies & Asthma">
+                    Sinusitis / Allergic Asthma
+                  </option>
+                  <option value="Migraine">Migraine & Neuralgia</option>
+                  <option value="Arthritis">Arthritis & Joint Pain</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Preferred Date</label>
+                <input
+                  type="date"
+                  class="form-control"
+                  id="book-date"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Select Available Time Slot</label>
+                <div class="time-slots-grid" id="time-slots-container">
+                  <button
+                    type="button"
+                    class="time-slot-btn selected"
+                    data-slot="09:30 AM"
+                  >
+                    09:30 AM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot-btn"
+                    data-slot="11:00 AM"
+                  >
+                    11:00 AM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot-btn"
+                    data-slot="12:15 PM"
+                  >
+                    12:15 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot-btn"
+                    data-slot="04:30 PM"
+                  >
+                    04:30 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot-btn"
+                    data-slot="06:00 PM"
+                  >
+                    06:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot-btn"
+                    data-slot="07:15 PM"
+                  >
+                    07:15 PM
+                  </button>
+                </div>
+              </div>
+
+              <button
+                type="submit"
+                class="btn-primary"
+                style="width: 100%; margin-top: 1rem"
+              >
+                <i data-lucide="check-circle"></i> Confirm Appointment Booking
+              </button>
+            </form>
+          </div> -->
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION
+    <section
+      class="section-padding"
+      id="testimonials"
+      style="background: rgba(244, 247, 243, 0.5)"
+    >
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="heart"></i> Patient Reviews
+          </div>
+          <h2>Stories of Recovery & Wellness</h2>
+          <p>
+            Hear from real patients who experienced transformative healing at
+            Hami Homoeo Clinic.
+          </p>
+        </div>
+
+
+        <div class="testimonials-grid" id="testimonials-grid-container">
+          <!-- Dynamic testimonial cards -->
+        </div>
+      </div>
+    </section> 
+
+    <!-- BLOGS & WELLNESS SECTION
+    <section class="section-padding" id="blogs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="book-open"></i> Natural Remedies & Insights
+          </div>
+          <h2>Health & Homeopathy Articles</h2>
+          <p>
+            Explore medical insights and holistic lifestyle advice written by
+            Dr. Nila K J.
+          </p>
+        </div>
+
+        <div class="blogs-grid" id="blogs-grid-container">
+          <!-- Dynamic blog cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & DUAL LOCATIONS SECTION -->
+    <section
+      class="section-padding"
+      id="contact"
+      style="background: rgba(247, 244, 239, 0.7)"
+    >
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i data-lucide="map-pin"></i> Visit Our Clinics
+          </div>
+          <h2>Contact & Location Details</h2>
+          <p>Located in Puthenchira and Azhikode (Kodungallur), Kerala.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Location Switcher & Details -->
+          <div>
+            <div class="location-tabs">
+              <button class="location-tab-btn active" data-loc="puthenchira">
+                Puthenchira Main Clinic
+              </button>
+              <button class="location-tab-btn" data-loc="azhikode">
+                Azhikode Branch Clinic
+              </button>
+            </div>
+
+            <div
+              class="glass-card"
+              style="padding: 2rem"
+              id="location-details-card"
+            >
+              <!-- Dynamic location info -->
+            </div>
+          </div>
+
+          <!-- Google Map View -->
+          <div>
+            <div class="map-container" id="map-frame-container">
+              <iframe
+                id="map-iframe"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3926.2163!2d76.2123!3d10.3254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDE5JzMxLjQiTiA3NsKwMTInNDQuMyJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>HAMI HOMOEO CLINIC</h3>
+            <p>
+              Holistic Health & Natural Healing. Personalized Homeopathic Care Guided by Dr. Nila K J, BHMS.
+            </p>
+            <div style="display: flex; gap: 1rem; color: var(--teal-accent)">
+              <i data-lucide="phone"></i> <span>9605008707</span>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-links-title">Quick Links</h4>
+            <ul class="footer-links-list">
+              <li><a href="#hero" class="footer-link">Home</a></li>
+              <li><a href="#about" class="footer-link">About Clinic</a></li>
+              <li><a href="#doctor" class="footer-link">Doctor Profile</a></li>
+              <li><a href="#treatments" class="footer-link">Treatments</a></li>
+              <li>
+                <a href="#appointment" class="footer-link">Book Appointment</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-links-title">Specialties</h4>
+            <ul class="footer-links-list">
+              <li>
+                <a href="#treatments" class="footer-link"
+                  >Psoriasis & Skin Care</a
+                >
+              </li>
+              <li>
+                <a href="#treatments" class="footer-link"
+                  >PCOS & Hormonal Care</a
+                >
+              </li>
+              <li>
+                <a href="#treatments" class="footer-link">Pediatric Immunity</a>
+              </li>
+              <li>
+                <a href="#treatments" class="footer-link">Allergic Asthma</a>
+              </li>
+              <li>
+                <a href="#treatments" class="footer-link"
+                  >Migraine & Joint Care</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-links-title">Clinic Locations</h4>
+            <p
+              style="
+                color: var(--sage-light);
+                font-size: 0.9rem;
+                margin-bottom: 0.8rem;
+              "
+            >
+              <strong>Puthenchira:</strong> MI Piazza, Maniyankavu, Thrissur
+              Dist.
+            </p>
+            <p style="color: var(--sage-light); font-size: 0.9rem">
+              <strong>Azhikode:</strong> Kodungallur, Pin: 680666
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            &copy; 2026 HAMI HOMOEO CLINIC. All rights reserved. Designed for
+            Excellence.
+          </div>
+          <div>Chief Physician: Dr. Nila K J, BHMS</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL CONTAINER (Dynamic for Treatments, Doctor Bio, Blogs, Booking Confirmation) -->
+    <div class="modal-overlay" id="modal-overlay">
+      <div class="modal-card" id="modal-card">
+        <button class="modal-close-btn" id="modal-close-btn">
+          <i data-lucide="x"></i>
+        </button>
+        <div id="modal-body-content"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
